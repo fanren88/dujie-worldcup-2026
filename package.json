@@ -1,0 +1,55 @@
+{
+  "name": "haizei-worldcup-2026",
+  "version": "1.0.0",
+  "description": "> **2026 年美加墨国际足联世界杯** 全量数据，包括 48 支球队、赛程、比赛详情、阵容、统计、排名等。零依赖、纯 Node.js CLI 工具，可作为 OpenCode/Claude Code 等 AI Agent助手的 Skill 使用，也可独立运行。",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wuchubuzai2018/haizei-worldcup-2026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "overrides": {
+    "postcss": "^8.5.10"
+  },
+  "bugs": {
+    "url": "https://github.com/wuchubuzai2018/haizei-worldcup-2026/issues"
+  },
+  "homepage": "https://github.com/wuchubuzai2018/haizei-worldcup-2026#readme",
+  "dependencies": {
+    "@ai-sdk/openai-compatible": "^2.0.50",
+    "@ai-sdk/react": "^3.0.207",
+    "@streamdown/cjk": "^1.0.3",
+    "@streamdown/code": "^1.1.1",
+    "@streamdown/math": "^1.0.2",
+    "@streamdown/mermaid": "^1.0.2",
+    "@tailwindcss/postcss": "^4.3.1",
+    "ai": "^6.0.205",
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": "^1.18.0",
+    "next": "^16.2.9",
+    "radix-ui": "^1.5.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "streamdown": "^2.5.0",
+    "tailwindcss": "^4.3.1",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.9",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  }
+}

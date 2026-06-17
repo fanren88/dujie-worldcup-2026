@@ -1,0 +1,13 @@
+{
+  "crons": [
+    {
+      "path": "/api/internal/refresh",
+      "schedule": "15 18 * * *"
+    }
+  ],
+  "functions": {
+    "src/app/api/internal/refresh/route.ts": {
+      "maxDuration": 300
+    }
+  }
+}

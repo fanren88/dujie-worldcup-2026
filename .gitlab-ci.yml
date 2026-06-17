@@ -1,0 +1,23 @@
+image: node:24
+
+stages:
+  - verify
+
+cache:
+  key:
+    files:
+      - package-lock.json
+  paths:
+    - .npm/
+
+verify:
+  stage: verify
+  variables:
+    npm_config_cache: "$CI_PROJECT_DIR/.npm"
+    WORLDCUP_API_KEY: "ci-only-api-key"
+    CRON_SECRET: "ci-only-cron-secret"
+  script:
+    - npm ci
+    - npm run lint
+    - npm test
+    - npm run build
